@@ -1,0 +1,192 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+}
+
+body {
+    font-family: "DM Sans", system-ui, sans-serif;
+    color: #1d2625;
+    line-height: 1.65;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+.navbar-brand {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 700;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    letter-spacing: 0.5px;
+}
+
+.btn-wine {
+    background: #198754;
+    border-color: #198754;
+    color: #fff;
+}
+
+.btn-wine:hover,
+.btn-wine:hover {
+    background: #146941;
+    border-color: #146941;
+    color: #fff;
+}
+
+.cancel-btn {
+    background: #6c757d;
+    border-color: #6c757d;
+    color: white;
+}
+
+.cancel-btn:hover {
+    background: #51585e;
+    border-color: #51585e;
+}
+
+.carousel-item img {
+    height: 100vh;
+    min-height: 520px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    z-index: 2;
+    bottom: 10%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.carousel-caption h2 {
+    font-size: 40px;
+    line-height: 1.05;
+}
+
+.carousel-caption p {
+    font-size: 17px;
+    max-width: 370px;
+}
+
+section {
+    padding: 80px 0;
+}
+
+.section-title {
+    font-size: 45px;
+}
+
+.section-sub {
+    color: #566;
+}
+
+#menu {
+    background: white;
+}
+
+
+.menu-card {
+    border: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(18, 48, 47, .12);
+}
+
+.menu-card .card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.menu-card .card-title {
+    font-size: 24px;
+}
+
+.menu-card .order {
+    margin-top: 8px;
+}
+
+.price {
+    color: #198754;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.btn-order {
+    background: white;
+    border-color: #198754;
+    color: #198754;
+}
+
+.btn-order:hover {
+    background: #198754;
+    color: white;
+}
+
+#about {
+    background: #f8f9fa;
+}
+
+#about img {
+    border-radius: 8px;
+    width: 100%;
+    max-height: 460px;
+    object-fit: cover;
+}
+
+.check-list {
+    list-style: none;
+    padding: 0;
+}
+
+.check-list li::before {
+    content: "\2713";
+    color: #198754;
+    font-weight: 700;
+    margin-right: 10px;
+}
+
+
+#reserve {
+    text-align: center;
+}
+
+
+footer {
+    color: #cfdcda;
+    padding-top: 64px;
+}
+
+footer h5 {
+    color: #fff;
+    font-size: 24px;
+}
+
+footer a {
+    color: #cfdcda;
+    text-decoration: none;
+}
+
+.location a:hover {
+    color: #198754;
+}
+
+.social a {
+    border-color: #198754;
+    color: #198754;
+}
+
+.social a:hover {
+    background: #198754;
+    color: white;
+}
+
+.copy {
+    border-top: 1px solid rgba(255, 255, 255, .15);
+    margin-top: 48px;
+    padding: 19px 0;
+    font-size: 14px;
+}
